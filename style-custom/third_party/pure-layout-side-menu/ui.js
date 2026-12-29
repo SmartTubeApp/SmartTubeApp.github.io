@@ -4,6 +4,9 @@
         menu     = document.getElementById('menu'),
         menuLink = document.getElementById('menuLink');
 
+    if (menuLink == null)
+        return;
+
     function toggleClass(element, className) {
         var classes = element.className.split(/\s+/),
             length = classes.length,
